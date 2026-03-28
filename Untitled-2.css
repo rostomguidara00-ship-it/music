@@ -1,0 +1,46 @@
+body{ background-image: url(kk.jpg);
+}
+header{
+text-align: center;
+color: beige;
+box-shadow: black;
+}
+.hh{
+ background: #000000;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    
+}
+.iconic{
+background: #000000;
+    padding: 20px;
+  border-radius: 15px;
+  margin-left: 22%;
+}
+.dna{
+background: #000000;
+    padding: 20px;
+  border-radius: 15px;
+  margin-left: 20%;
+}
+.money-trees{
+background: #000000;
+    padding: 20px;
+  border-radius: 15px;
+  margin-left: 19%;
+  margin-top: 7%;
+}
+.s-p{
+
+  background: #000000;
+    padding: 20px;
+  border-radius: 15px;
+   margin-left: 23%;
+}
+.pp{
+right: 10%;
+  color: azure;
+}
+
+
